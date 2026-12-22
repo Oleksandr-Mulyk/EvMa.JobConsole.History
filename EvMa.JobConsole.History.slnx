@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/EvMa.JobConsole.History.Samples/EvMa.JobConsole.History.Samples.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/EvMa.JobConsole.History/EvMa.JobConsole.History.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EvMa.JobConsole.History.IntegrationTests/EvMa.JobConsole.History.IntegrationTests.csproj" />
+    <Project Path="tests/EvMa.JobConsole.History.UnitTests/EvMa.JobConsole.History.UnitTests.csproj" />
+  </Folder>
+</Solution>
